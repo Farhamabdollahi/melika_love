@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff0f5">
+<title>برای ملیکا، دخترم ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+:root{--pink:#f5a9c5;--deep:#a94e76;--ink:#70485a;--cream:#fff9fb;--rose:#ffe4ee}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Vazirmatn",Tahoma,sans-serif;color:var(--ink);background:radial-gradient(circle at 15% 10%,#fff 0,transparent 28%),linear-gradient(145deg,#fff8fb,#ffeaf2 55%,#fff7fa);min-height:100vh;overflow-x:hidden}
+body:before,body:after{content:"♡";position:fixed;color:#f4b7ce;opacity:.22;font-size:180px;z-index:-1;pointer-events:none}
+body:before{top:4%;left:4%;transform:rotate(-18deg)}body:after{bottom:2%;right:3%;font-size:230px}
+main{width:min(920px,92%);margin:auto;padding:35px 0 55px}
+.top{text-align:center;padding:20px 10px 12px}
+.eyebrow{letter-spacing:2px;color:#c27a98;font-size:12px}
+h1{font-size:clamp(34px,7vw,62px);line-height:1.3;margin:10px 0;color:var(--deep);font-weight:800}
+.subtitle{font-size:16px;color:#987184}
+.heart{color:#e77da5}
+.panel{background:#ffffffc9;border:1px solid #f7d5e2;border-radius:28px;box-shadow:0 18px 55px #b85b7d18;padding:clamp(20px,5vw,42px);margin:22px auto;backdrop-filter:blur(8px)}
+.envelope-wrap{display:grid;place-items:center;padding:18px 0 8px}
+.envelope{position:relative;width:min(330px,78vw);height:205px;border:0;background:transparent;cursor:pointer;filter:drop-shadow(0 13px 15px #b85b7d24);transition:transform .25s}
+.envelope:hover{transform:translateY(-5px)}
+.env-back{position:absolute;inset:0;background:#f6b8ce;border-radius:12px}
+.env-front{position:absolute;inset:0;background:linear-gradient(145deg,#ffdce8,#f4a9c4);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border-radius:12px}
+.env-flap{position:absolute;inset:0;background:#fbd0df;clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform .7s;z-index:3;border-radius:12px}
+.seal{position:absolute;z-index:4;top:78px;left:calc(50% - 25px);width:50px;height:50px;border-radius:50%;background:#c96d91;color:white;display:grid;place-items:center;font-size:25px;box-shadow:0 3px 9px #a94e7644;transition:opacity .3s}
+.envelope.open .env-flap{transform:rotateX(180deg);z-index:0}.envelope.open .seal{opacity:0}
+.env-note{position:absolute;z-index:2;left:8%;right:8%;top:15px;height:150px;background:#fffafc;border-radius:9px;display:grid;place-items:center;color:#b65d81;font-size:17px;transition:transform .7s}
+.envelope.open .env-note{transform:translateY(-92px)}
+.hint{text-align:center;color:#b17891;font-size:13px;margin:9px 0 0}
+.letter{display:none;animation:rise .8s ease both}.letter.show{display:block}
+@keyframes rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+.letter h2{text-align:center;color:var(--deep);font-size:27px;margin:4px 0 20px}
+.letter p{font-size:16px;line-height:2.2;margin:12px 0}
+.sign{text-align:left;color:#b45e82;font-weight:700;margin-top:24px}
+.section-title{text-align:center;color:var(--deep);font-size:22px;margin:8px 0 18px}
+.reasons{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.reason{background:#fff5f9;border:1px solid #f9dce7;border-radius:16px;padding:14px;text-align:center;line-height:1.8}
+.reason span{display:block;font-size:22px;margin-bottom:3px}
+.future-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.future-card{background:linear-gradient(145deg,#fff7fa,#ffeaf2);border:1px solid #f6d1df;border-radius:18px;padding:19px 14px;text-align:center;line-height:1.9;min-height:145px;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:transform .2s,box-shadow .2s}
+.future-card:hover{transform:translateY(-4px);box-shadow:0 10px 24px #b85b7d18}
+.future-card span{font-size:30px;margin-bottom:5px}
+.future-card strong{color:#a94e76;font-size:16px}
+.future-card small{color:#987184;font-size:13px;margin-top:4px}
+.controls{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:18px}
+button,.file-label{font:inherit;border:0;border-radius:999px;padding:11px 18px;background:#f4b0c9;color:#743d57;cursor:pointer;transition:.2s}
+button:hover,.file-label:hover{background:#ee9fbd;transform:translateY(-1px)}
+button.secondary,.file-label.secondary{background:#fff0f5;border:1px solid #f2c7d8}
+input[type=file]{display:none}
+footer{text-align:center;color:#b58298;font-size:13px;padding:20px}
+.music-status{font-size:12px;color:#a4778c;text-align:center;margin-top:10px}
+
+#introGate{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 50% 35%,#5b1738 0%,#24091a 58%,#10040c 100%);color:#fff4f8;text-align:center;transition:opacity .7s,visibility .7s}
+#introGate.hide{opacity:0;visibility:hidden;pointer-events:none}
+.intro-card{width:min(460px,92vw);padding:36px 24px;border:1px solid #ffffff30;border-radius:28px;background:#ffffff12;box-shadow:0 20px 70px #0005;backdrop-filter:blur(10px)}
+.intro-heart{font-size:52px;display:block;animation:introBeat 1.2s ease-in-out infinite}
+.intro-card h2{font-size:clamp(27px,6vw,38px);margin:12px 0;color:#fff}
+.intro-card p{line-height:2;color:#ffd8e8;margin:10px 0 24px}
+#enterSite{background:linear-gradient(135deg,#ffb4d0,#f27eac);color:#561c37;font-weight:700;padding:14px 28px;box-shadow:0 8px 24px #f27eac45}
+@keyframes introBeat{50%{transform:scale(1.15)}}
+
+@media(max-width:560px){.reasons,.future-grid{grid-template-columns:1fr 1fr}.panel{border-radius:22px}.letter p{font-size:15px}.future-card{padding:15px 9px;min-height:150px}}
+</style>
+</head>
+<body>
+
+<div id="introGate">
+  <div class="intro-card">
+    <span class="intro-heart">♡</span>
+    <h2>یه سورپرایز برای ملیکا</h2>
+    <p>قبل از اینکه وارد بشی، این آهنگ رو بهت تقدیم می‌کنم...<br>آماده‌ای؟</p>
+    <button id="enterSite">ورود به دنیای کوچولوی من ♥</button>
+    <div id="introStatus" style="font-size:12px;color:#ffd8e8;margin-top:14px">برای شروع موسیقی، روی دکمه بزن</div>
+  </div>
+</div>
+
+<main>
+  <header class="top">
+    <div class="eyebrow">A LITTLE SURPRISE, MADE WITH LOVE</div>
+    <h1>برای ملیکا <span class="heart">♡</span></h1>
+    <div class="subtitle">دخترم، این گوشه‌ی کوچیک از دنیای من برای توئه...</div>
+  </header>
+
+  <section class="panel" aria-label="نامه عاشقانه">
+    <div class="envelope-wrap">
+      <button class="envelope" id="envelope" aria-label="باز کردن نامه">
+        <div class="env-back"></div>
+        <div class="env-note">یک نامه‌ی کوچولو<br>برای دخترم ♡</div>
+        <div class="env-front"></div>
+        <div class="env-flap"></div>
+        <div class="seal">♥</div>
+      </button>
+    </div>
+    <p class="hint" id="hint">روی پاکت بزن تا نامه‌ات باز بشه</p>
+    <article class="letter" id="letter">
+      <h2>دختر قشنگم، ملیکا ♡</h2>
+      <p>روزت مبارک، دخترم. شاید امروز نتونم کنارت باشم و این هدیه رو با دست‌هام بهت بدم، اما دلم می‌خواست یه گوشه‌ی کوچیک از این دنیا رو فقط برای تو بسازم.</p>
+      <p>می‌خوام بدونی فاصله چیزی از قشنگیِ احساسم کم نمی‌کنه. حتی از دور هم، بودنت می‌تونه روزم رو قشنگ‌تر کنه. ممنونم که با بودنت به لحظه‌های من رنگ می‌دی.</p>
+      <p>امیدوارم همیشه بخندی، به آرزوهات برسی و هیچ‌وقت فراموش نکنی که برای من چقدر عزیزی. این صفحه فقط یه یادگاری کوچیکه؛ دوست داشتنت خیلی بزرگ‌تر از چیزیه که توی چند خط جا بشه.</p>
+      <p class="sign">با تمام عشق، برای تو ♥</p>
+    </article>
+  </section>
+
+  <section class="panel">
+    <h2 class="section-title">چند دلیل برای خاص بودنت ♡</h2>
+    <div class="reasons">
+      <div class="reason"><span>🌷</span>لبخندت روزمو قشنگ می‌کنه</div>
+      <div class="reason"><span>✨</span>بودنت برای من خاصه</div>
+      <div class="reason"><span>💗</span>با تو حتی فاصله هم آسون‌تره</div>
+      <div class="reason"><span>🦋</span>خودِ خودت بودنِ تو دوست‌داشتنیه</div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 class="section-title">چیزهایی که دوست دارم باهات تجربه کنم ♡</h2>
+    <p style="text-align:center;line-height:2;margin:-5px 0 20px;color:#987184">هنوز کلی لحظه‌ی قشنگ هست که می‌تونیم کنار هم بسازیم...</p>
+    <div class="future-grid">
+      <div class="future-card"><span>✈️</span><strong>سفرهای دونفره</strong><small>دیدن جاهای تازه و ساختن خاطره‌های تازه</small></div>
+      <div class="future-card"><span>🌿</span><strong>قدم‌زدن‌های طولانی</strong><small>حرف زدن از هر چیزی، بدون عجله</small></div>
+      <div class="future-card"><span>🌅</span><strong>تماشای غروب</strong><small>یک غروب قشنگ و آرامشِ کنار هم بودن</small></div>
+      <div class="future-card"><span>☕</span><strong>لحظه‌های ساده</strong><small>خندیدن، گپ زدن و خوشحال بودن به چیزهای کوچک</small></div>
+    </div>
+    <p style="text-align:center;color:#b45e82;font-weight:600;margin:22px 0 0">قشنگ‌ترین خاطره‌ها هنوز نرسیدن... ♥</p>
+  </section>
+
+  <section class="panel" style="text-align:center">
+    <h2 class="section-title">یه آهنگ برای تو 🎵</h2>
+    <p>این همون آهنگیه که از لحظه‌ی ورود همراه این هدیه برات پخش می‌شه. ♡</p>
+    <div class="controls">
+      <label class="file-label" for="song">انتخاب آهنگ</label>
+      <input id="song" type="file" accept="audio/*">
+      <button class="secondary" id="play" disabled>▶ پخش آهنگ</button>
+      <button class="secondary" id="pause" disabled>Ⅱ توقف</button>
+    </div>
+    <div class="music-status" id="musicStatus">آهنگ مخصوص ملیکا آماده‌ست؛ می‌تونی دوباره پخشش کنی یا متوقفش کنی.</div>
+    <audio id="audio" src="song.mp3" preload="auto" loop></audio>
+  </section>
+  <footer>ساخته شده با عشق، فقط برای ملیکا <span class="heart">♥</span></footer>
+</main>
+<script>
+const envelope=document.getElementById('envelope');
+const letter=document.getElementById('letter');
+const hint=document.getElementById('hint');
+envelope.addEventListener('click',()=>{
+  const opened=envelope.classList.toggle('open');
+  if(opened){setTimeout(()=>letter.classList.add('show'),350);hint.textContent='این نامه فقط برای تو نوشته شده، دخترم ♡';}
+  else{letter.classList.remove('show');hint.textContent='هر وقت خواستی دوباره نامه رو باز کن ♡';}
+});
+const audio=document.getElementById('audio'),song=document.getElementById('song'),play=document.getElementById('play'),pause=document.getElementById('pause'),status=document.getElementById('musicStatus');
+const introGate=document.getElementById('introGate'),enterSite=document.getElementById('enterSite'),introStatus=document.getElementById('introStatus');
+play.disabled=false;pause.disabled=false;
+enterSite.addEventListener('click',async()=>{
+  try{
+    await audio.play();
+    status.textContent='در حال پخش آهنگ برای ملیکا ♡';
+    introStatus.textContent='♥';
+  }catch(err){
+    introStatus.textContent='برای پخش آهنگ، یک بار دیگر روی دکمه بزن.';
+    return;
+  }
+  introGate.classList.add('hide');
+});
+song.addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;audio.src=URL.createObjectURL(f);play.disabled=false;pause.disabled=false;status.textContent='آهنگ انتخابی جدید آماده‌ست.';});
+play.addEventListener('click',async()=>{try{await audio.play();status.textContent='در حال پخش آهنگ برای ملیکا ♡';}catch{status.textContent='پخش آهنگ انجام نشد؛ دوباره امتحان کن.';}});
+pause.addEventListener('click',()=>{audio.pause();status.textContent='آهنگ متوقف شد.';});
+</script>
+</body>
+</html>
