@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>برای ملیکا ❤️</title>
+<style>
+:root{--pink:#ff8fc8;--soft:#ffd9ec}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#fff;text-align:center;font-family:Tahoma,Arial,sans-serif;
+background:radial-gradient(ellipse at top,#59254f 0,#211329 42%,#0b0a15 100%);overflow-x:hidden}
+main{width:min(1180px,100%);margin:auto;padding:28px 16px 70px;position:relative;z-index:1}
+.hero{padding:10px 10px 22px}
+h1{font-size:clamp(28px,5vw,52px);color:var(--pink);margin:0 0 12px;text-shadow:0 0 24px #ff5db566}
+.subtitle{color:var(--soft);font-size:clamp(14px,2.5vw,18px);line-height:2;margin:0 auto 24px;max-width:760px}
+.movie{width:100%;margin:0 auto;border:1px solid #ffffff35;border-radius:20px;overflow:hidden;
+background:#0c0a13;box-shadow:0 20px 70px #0009}
+.movie img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;background:#0c0a13}
+.hint{font-size:12px;color:#cdb4ca;margin:12px 0 24px}
+.audio{margin:22px auto 34px;padding:18px;border:1px solid #ffffff20;background:#ffffff0b;border-radius:18px;max-width:560px}
+.audio p{margin:0 0 12px;color:var(--soft)}audio{width:100%}
+.section{margin:24px auto;padding:24px 20px;border:1px solid #ffffff20;background:linear-gradient(145deg,#ffffff12,#ffffff06);border-radius:20px;box-shadow:0 12px 40px #0004}
+.section h2{color:var(--pink);margin:0 0 12px;font-size:23px}.section p{line-height:2;color:#f8e9f2;margin:0}
+button{border:0;border-radius:999px;padding:13px 24px;margin-top:18px;background:linear-gradient(90deg,#ff75b9,#d88aff);color:#281127;font-weight:bold;font-size:15px;cursor:pointer}
+#surprise{display:none;margin-top:18px;color:#ffe0ef;line-height:2.1;font-size:16px;animation:fade .7s ease}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.tile{padding:16px 8px;background:#ffffff0b;border:1px solid #ffffff16;border-radius:14px;color:#ffe4f2;line-height:1.9}
+footer{color:#caaec5;font-size:13px;margin-top:28px}
+.heart{position:fixed;bottom:-30px;color:#ff9bd0;opacity:.5;pointer-events:none;animation:rise linear infinite;z-index:0}
+@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:560px){main{padding:20px 8px 50px}.tiles{grid-template-columns:1fr}.movie{border-radius:12px}}
+</style></head>
+<body><main>
+<header class="hero"><h1>برای ملیکا، دخترم ❤️</h1>
+<p class="subtitle">از رامسر تا تهران؛ قشنگ‌ترین مسیر، مسیریه که آخرش به تو می‌رسم.</p></header>
+<div class="movie"><img src="melika_story.gif" alt="داستان عاشقانه برای ملیکا"></div>
+<p class="hint">تصویر کامل و بزرگ‌تر نمایش داده می‌شود ✨</p>
+<section class="audio"><p>🎵 آهنگ مخصوص تو</p><audio controls autoplay loop>
+<source src="song.mp3" type="audio/mpeg">مرورگرت از پخش صدا پشتیبانی نمی‌کند.</audio>
+<div class="hint">اگر خودکار پخش نشد، دکمه پخش را بزن.</div></section>
+<section class="section"><h2>یه چیزی برای تو دارم 💌</h2><p>روی دکمه بزن...</p>
+<button id="open" type="button">باز کردن نامه ❤️</button>
+<div id="surprise">ملیکا جان،<br>شاید این فقط یه داستان کوتاه باشه، ولی چیزی که برام قشنگش می‌کنه فکر کردن به توئه. امیدوارم همیشه لبخند روی لبت باشه و کنار هم کلی خاطره قشنگ بسازیم. ❤️</div></section>
+<section class="section"><h2>سه تا قول کوچیک</h2><div class="tiles">
+<div class="tile">🌷<br>همیشه بهت<br>دلیل لبخند بدم</div>
+<div class="tile">🌙<br>خاطره‌های قشنگ<br>بسازیم</div>
+<div class="tile">❤️<br>هوای دلت رو<br>داشته باشم</div></div></section>
+<footer>ساخته‌شده با عشق، فقط برای ملیکا ♡</footer></main>
+<script>
+document.getElementById('open').addEventListener('click',()=>{const s=document.getElementById('surprise');s.style.display='block';document.getElementById('open').textContent='نامه باز شد ❤️'});
+for(let i=0;i<14;i++){const e=document.createElement('span');e.className='heart';e.textContent=Math.random()>.5?'♥':'♡';e.style.left=(Math.random()*100)+'vw';e.style.animationDuration=(9+Math.random()*12)+'s';e.style.animationDelay=(-Math.random()*18)+'s';e.style.fontSize=(12+Math.random()*18)+'px';document.body.appendChild(e)}
+</script></body></html>
